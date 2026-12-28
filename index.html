@@ -144,9 +144,10 @@ h3{font-family:"ABC Bingo",sans-serif;font-weight:400;font-size:clamp(20px,calc(
 .chan-line{display:block;margin-top:12px;font-size:calc(var(--body)*1px);line-height:1.45;opacity:.92}
 @media (max-width:960px){.chans{grid-template-columns:1fr 1fr}}
 @media (max-width:620px){.chans{grid-template-columns:1fr;gap:40px;margin-top:36px}.chan-img{border-radius:20px}}
-.mosaics{display:grid;grid-template-columns:1fr 1fr;gap:calc(60*var(--u));margin-top:calc(110*var(--u))} /* each channel's full TikTok profile grid */
+.mosaics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(60*var(--u));margin-top:calc(110*var(--u))} /* each channel's full TikTok profile grid */
 .mosaic{background:#fff;border-radius:calc(28*var(--u));overflow:hidden;min-height:420px}
 .mosaic a{display:block;padding:24px;color:var(--navy);font-weight:600}
+@media (max-width:1100px){.mosaics{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){.mosaics{grid-template-columns:1fr;gap:18px;margin-top:40px}.mosaic{border-radius:18px}}
 .films{list-style:none;display:flex;justify-content:space-between;gap:calc(60*var(--u));margin-top:calc(110*var(--u))}
 .film{display:flex;flex-direction:column;align-items:flex-start;width:calc(432*var(--u));color:#fff;text-decoration:none}
@@ -433,6 +434,7 @@ h2.rise{display:grid}
     <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@fastjourney0" data-unique-id="fastjourney0" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@fastjourney0?refer=creator_embed">@fastjourney0 on TikTok</a></section>
 </blockquote></div>
     <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@thebritishreel" data-unique-id="thebritishreel" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@thebritishreel?refer=creator_embed">@thebritishreel on TikTok</a></section></blockquote></div>
+    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@faits.dino" data-unique-id="faits.dino" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@faits.dino?refer=creator_embed">@faits.dino on TikTok</a></section></blockquote></div>
   </div>
 </section>
 
