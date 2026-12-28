@@ -235,7 +235,8 @@ section.services::before{content:"";display:block;height:4px;margin-bottom:clamp
 .cal.mail .msg{position:absolute;left:0;right:0;bottom:clamp(6px,calc(16*var(--u)),18px);margin:0;text-align:center;min-height:0}
 .cal.mail .mail-addr{font-size:clamp(20px,calc(32*var(--u)),32px)} /* the address sits under the title, not level with it */
 .cal.mail h3{font-size:clamp(28px,calc(52*var(--u)),54px);line-height:1} /* the card title leads, bigger than the address under it */
-.hero-mail{display:flex;width:max-content;min-width:244px;margin:2.2em auto 0} /* same size and style as the site's other buttons */
+.hero-mail{display:flex;width:max-content;min-width:244px;margin:2.2em auto 0}
+@media (max-width:760px){.hero .hero-mail{min-width:0;min-height:42px;font-size:14px;padding:0 22px;margin-top:1.6em}} /* on phones the button stays smaller than the films and the headline */ /* same size and style as the site's other buttons */
 .mail-addr{display:block;margin-top:clamp(20px,calc(34*var(--u)),38px);font-family:"ABC Bingo",sans-serif;font-size:clamp(24px,calc(44*var(--u)),46px);line-height:1;letter-spacing:-.015em;color:var(--navy);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.18em;overflow-wrap:anywhere;transition:color .2s}
 .mail-addr:hover{color:var(--blue)}
 .mail-acts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:clamp(22px,calc(36*var(--u)),40px)}
