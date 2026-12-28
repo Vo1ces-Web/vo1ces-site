@@ -124,6 +124,19 @@ h3{font-family:"ABC Bingo",sans-serif;font-weight:400;font-size:clamp(20px,calc(
 .head{display:flex;justify-content:space-between;align-items:end;gap:40px}
 .head .lead{max-width:24em}
 .channels{background:var(--blue);color:#fff;padding-block:0 var(--sec)} /* same blue as the contact section above, so the footer static starts from it */
+.chans{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(48*var(--u));margin-top:calc(100*var(--u))} /* our own channel cards, in VO1CES colours */
+.chan{display:block;color:#fff;text-decoration:none}
+.chan-img{display:block;aspect-ratio:4/5;border-radius:calc(30*var(--u));overflow:hidden;background:var(--navy)}
+.chan-img img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;transition:transform .6s cubic-bezier(.2,.6,.2,1)}
+.chan:hover .chan-img img{transform:scale(1.05)}
+.chan-info{display:flex;align-items:center;gap:14px;margin-top:22px}
+.chan-av{position:relative;flex:none;width:52px;height:52px}.chan-av svg{width:100%;height:100%;fill:var(--navy)}.chan-av b{position:absolute;inset:0;display:grid;place-items:center;font-family:"ABC Bingo",sans-serif;font-size:19px;font-weight:400;color:#fff;letter-spacing:-.02em}
+.chan-txt{display:flex;flex-direction:column;min-width:0}.chan-txt strong{font-family:"ABC Bingo",sans-serif;font-weight:400;font-size:clamp(20px,calc(32*var(--u)),28px);line-height:1}.chan-txt span{font-size:15px;opacity:.85;margin-top:4px}
+.chan-go{margin-left:auto;flex:none;background:var(--navy);color:#fff;font-family:"ABC Bingo",sans-serif;font-size:14px;letter-spacing:.03em;text-transform:uppercase;padding:11px 16px;border-radius:999px;transition:background .2s,color .2s}
+.chan:hover .chan-go{background:#fff;color:var(--navy)}
+.chan-line{display:block;margin-top:12px;font-size:calc(var(--body)*1px);line-height:1.45;opacity:.92}
+@media (max-width:960px){.chans{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.chans{grid-template-columns:1fr;gap:40px;margin-top:36px}.chan-img{border-radius:20px}}
 .mosaics{display:grid;grid-template-columns:1fr 1fr;gap:calc(60*var(--u));margin-top:calc(110*var(--u))} /* each channel's full TikTok profile grid */
 .mosaic{background:#fff;border-radius:calc(28*var(--u));overflow:hidden;min-height:420px}
 .mosaic a{display:block;padding:24px;color:var(--navy);font-weight:600}
@@ -422,10 +435,10 @@ h2.rise{display:grid}
 </section>
 <section class="channels wrap" id="channels">
   <div class="head"><h2 class="rise"><span class="ln"><span>Our channels.</span></span></h2></div>
-  <div class="mosaics">
-    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@fastjourney0" data-unique-id="fastjourney0" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@fastjourney0?refer=creator_embed">@fastjourney0 on TikTok</a></section>
-</blockquote></div>
-    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@thebritishreel" data-unique-id="thebritishreel" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@thebritishreel?refer=creator_embed">@thebritishreel on TikTok</a></section></blockquote></div>
+  <div class="chans">
+    <a class="chan" href="https://www.tiktok.com/@fastjourney0" target="_blank" rel="noopener"><span class="chan-img"><img src="media/ch-fastjourney.jpg" alt="A train crashed through a station wall, from FastJourney" decoding="async"></span><span class="chan-info"><span class="chan-av"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M3 0h4l3 3v4l-3 3H3L0 7V3z"/></svg><b>FJ</b></span><span class="chan-txt"><strong>FastJourney</strong><span>@fastjourney0</span></span><span class="chan-go">Follow on TikTok</span></span><span class="chan-line">History’s strangest stories, one at a time.</span></a>
+    <a class="chan" href="https://www.tiktok.com/@thebritishreel" target="_blank" rel="noopener"><span class="chan-img"><img src="media/tt-britishreel.jpg" alt="A Tower of London Yeoman Warder with a raven, from The British Reel" decoding="async"></span><span class="chan-info"><span class="chan-av"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M3 0h4l3 3v4l-3 3H3L0 7V3z"/></svg><b>BR</b></span><span class="chan-txt"><strong>The British Reel</strong><span>@thebritishreel</span></span><span class="chan-go">Follow on TikTok</span></span><span class="chan-line">British history, told as short stories.</span></a>
+    <a class="chan" href="https://www.tiktok.com/@faits.dino" target="_blank" rel="noopener"><span class="chan-img"><img src="media/tt-faitsdino.jpg" alt="A man touching a giant dinosaur leg, from Faits Dino" decoding="async"></span><span class="chan-info"><span class="chan-av"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M3 0h4l3 3v4l-3 3H3L0 7V3z"/></svg><b>FD</b></span><span class="chan-txt"><strong>Faits Dino</strong><span>@faits.dino</span></span><span class="chan-go">Follow on TikTok</span></span><span class="chan-line">Dinosaur facts, brought back to life.</span></a>
   </div>
 </section>
 </main>
@@ -690,12 +703,6 @@ document.querySelectorAll('.tt-cover').forEach(b=>{
     hero.style.height=(sb+Z+card+84)+'px';
   };
   lay(); addEventListener('resize',lay); document.fonts&&document.fonts.ready.then(lay);
-})();
-// ---- Channel mosaics: TikTok's profile embed loads only as the section nears the screen ----
-(()=>{
-  const box=document.querySelector('.mosaics'); if(!box) return;
-  if(/claude/.test(location.hostname)) return; // Claude's preview blocks TikTok: keep the plain links there
-  new IntersectionObserver((es,o)=>{ if(es[0].isIntersecting){ o.disconnect(); const sc=document.createElement('script'); sc.async=true; sc.src='https://www.tiktok.com/embed.js'; document.body.appendChild(sc); } },{rootMargin:'900px 0px'}).observe(box);
 })();
 // ---- Nav underline for the current section ----
 (()=>{
