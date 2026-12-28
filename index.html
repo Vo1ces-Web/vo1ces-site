@@ -123,8 +123,7 @@ h3{font-family:"ABC Bingo",sans-serif;font-weight:400;font-size:clamp(20px,calc(
 .work{background:var(--navy);color:#fff;padding-block:var(--sec)}
 .head{display:flex;justify-content:space-between;align-items:end;gap:40px}
 .head .lead{max-width:24em}
-.channels{background:var(--blue);color:#fff;padding-block:var(--sec)} /* last section, blue, so the footer static starts from it */
-.book{background:var(--navy)!important} #bookEyes [fill="#181173"],#bookEyes .eyesNavy{fill:var(--blue)} /* pupils show on navy */ /* navy, so the contact section reads apart from the blue channels after it */
+.channels{background:var(--navy);color:#fff;padding-block:var(--sec)} /* takes the place and colour of the old work section */ /* navy, so the contact section reads apart from the blue channels after it */
 .chans{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(48*var(--u));margin-top:calc(100*var(--u))} /* our own channel cards, in VO1CES colours */
 .chan{display:block;color:#fff;text-decoration:none}
 .chan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;border-radius:calc(30*var(--u));overflow:hidden;background:var(--navy)} /* six covers per channel, like the profile grid */
@@ -396,13 +395,15 @@ h2.rise{display:grid}
 
 
 
-<section class="work wrap" id="work">
-  <div class="head"><h2 class="rise"><span class="ln"><span>Watch it before</span></span> <span class="ln"><span>you book it.</span></span></h2></div>
-  <ul class="films"><li><div class="film tt"><span class="phone"><span class="card" style="--w:400"><button class="tt-cover" type="button" data-tt="7599707401876442390" aria-label="Play The British Reel here"><img src="media/tt-britishreel.jpg" alt="A still from The British Reel on TikTok" draggable="false" loading="lazy"><span class="play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 12 12"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="#181173"/></svg></span></button></span></span>
-<span class="film-kind">Our TikTok channel</span><strong>The British Reel</strong><span class="film-d">British history, told as short stories.</span><a class="film-go" href="https://www.tiktok.com/@thebritishreel/video/7599707401876442390" target="_blank" rel="noopener">Watch on TikTok</a></div></li><li><div class="film tt"><span class="phone"><span class="card" style="--w:400"><button class="tt-cover" type="button" data-tt="7601073517047696662" aria-label="Play Faits Dino here"><img src="media/tt-faitsdino.jpg" alt="A still from Faits Dino on TikTok" draggable="false" loading="lazy"><span class="play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 12 12"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="#181173"/></svg></span></button></span></span>
-<span class="film-kind">Our TikTok channel</span><strong>Faits Dino</strong><span class="film-d">Dinosaur facts, brought back to life.</span><a class="film-go" href="https://www.tiktok.com/@faits.dino/video/7601073517047696662" target="_blank" rel="noopener">Watch on TikTok</a></div></li><li><div class="film tt"><span class="phone"><span class="card" style="--w:400"><button class="tt-cover" type="button" data-tt="7693075504764669217" aria-label="Play FastJourney here"><img src="media/tt-fastjourney.jpg" alt="A still from FastJourney on TikTok" draggable="false" loading="lazy"><span class="play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 12 12"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="#181173"/></svg></span></button></span></span>
-<span class="film-kind">Our TikTok channel</span><strong>FastJourney</strong><span class="film-d">History’s strangest stories, one at a time.</span><a class="film-go" href="https://www.tiktok.com/@fastjourney0/video/7693075504764669217" target="_blank" rel="noopener">Watch on TikTok</a></div></li></ul>
-
+<section class="channels wrap" id="channels">
+  <div class="head"><h2 class="rise"><span class="ln"><span>Our channels.</span></span></h2></div>
+  <div class="mosaics">
+    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@fastjourney0" data-unique-id="fastjourney0" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@fastjourney0?refer=creator_embed">@fastjourney0 on TikTok</a></section>
+</blockquote></div>
+    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@thebritishreel" data-unique-id="thebritishreel" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@thebritishreel?refer=creator_embed">@thebritishreel on TikTok</a></section></blockquote></div>
+    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@faits.dino" data-unique-id="faits.dino" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@faits.dino?refer=creator_embed">@faits.dino on TikTok</a></section>
+</blockquote></div>
+  </div>
 </section>
 
 <section class="services wrap" id="services">
@@ -445,13 +446,7 @@ h2.rise{display:grid}
   </div>
 </section>
 
-<section class="channels wrap" id="channels">
-  <div class="head"><h2 class="rise"><span class="ln"><span>Our channels.</span></span></h2></div>
-  <div class="mosaics">
-    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@fastjourney0" data-unique-id="fastjourney0" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@fastjourney0?refer=creator_embed">@fastjourney0 on TikTok</a></section>
-</blockquote></div>
-    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@thebritishreel" data-unique-id="thebritishreel" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@thebritishreel?refer=creator_embed">@thebritishreel on TikTok</a></section></blockquote></div>
-    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@faits.dino" data-unique-id="faits.dino" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@faits.dino?refer=creator_embed">@faits.dino on TikTok</a></section>
+
 </main>
 
 <footer class="foot"><canvas class="static" id="brandStatic" aria-hidden="true"></canvas>
@@ -463,7 +458,7 @@ h2.rise{display:grid}
 <path d="M18.9467 19.572L14.8867 15.736V3.836L18.9467 0H23.3147L27.3467 3.836V15.736L23.3147 19.572H18.9467ZM20.3747 15.792H21.8307L22.9787 14.98L23.4267 13.552V6.02L22.9787 4.592L21.8307 3.78H20.3747L19.2267 4.592L18.8067 6.02V13.552L19.2267 14.98L20.3747 15.792Z" fill="#fff"/>
 <path d="M9.436 19.572H5.012L0 0H4.032L7.224 12.656L10.416 0H14.448L9.436 19.572Z" fill="#fff"/>
 </svg></div></div>
-  <div class="wrap foot-end"><nav class="foot-nav" aria-label="Footer"><div class="fl"><a href="#work">Work</a><a href="#services">Services</a><a href="#how">How it works</a></div><div class="fr"><a href="https://www.tiktok.com/@fastjourney0">FastJourney</a><a href="https://www.tiktok.com/@thebritishreel">The British Reel</a><a href="mailto:contact@vo1ces.com">contact@vo1ces.com</a></div></nav></div>
+  <div class="wrap foot-end"><nav class="foot-nav" aria-label="Footer"><div class="fl"><a href="#channels">Channels</a><a href="#services">Services</a><a href="#how">How it works</a></div><div class="fr"><a href="https://www.tiktok.com/@fastjourney0">FastJourney</a><a href="https://www.tiktok.com/@thebritishreel">The British Reel</a><a href="mailto:contact@vo1ces.com">contact@vo1ces.com</a></div></nav></div>
 </footer>
 <script>
 const STATIC={colA:'#181173',colB:'#2347D6',colC:'#FFFFFF',pixel:4,density:0.5,sparkle:0.02,blotch:0.4,blotchSize:14,fps:24,tear:0.1,roll:0.15,scan:0.2,vignette:0.3}; const staticPreset=()=>STATIC;
@@ -808,7 +803,7 @@ document.querySelectorAll('.tt-cover').forEach(b=>{
     cv.px={step(){ if(Math.random()<.35&&dots.length){const d=dots[Math.random()*dots.length|0];draw(d,0);if(place(d))draw(d,1);} }};
     io.observe(cv);
   };
-  loose('.work',[['#3A33B8',.6],['#3B5BE0',.4]],'h2,.film-kind,.film strong,.film-d,.film-go');
+  loose('.channels',[['#3A33B8',.6],['#3B5BE0',.4]],'h2,.mosaic');
   loose('.how',[['#FFFFFF',.62],['#B4C6FD',.38]],'h2,h3,.steps p,.num-eye,.trust');
   const SKY=[['#2B50DF',.5],['#7391FF',.42],['#FFFFFF',.08]];
   loose('.hero',SKY,'h1,.sub,.ctas .btn');
