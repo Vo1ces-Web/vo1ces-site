@@ -123,7 +123,7 @@ h3{font-family:"ABC Bingo",sans-serif;font-weight:400;font-size:clamp(20px,calc(
 .work{background:var(--navy);color:#fff;padding-block:var(--sec)}
 .head{display:flex;justify-content:space-between;align-items:end;gap:40px}
 .head .lead{max-width:24em}
-.channels{background:var(--blue);color:#fff;padding-block:0 var(--sec)} /* same blue as the contact section above, so the footer static starts from it */
+.channels{background:#F4F4F8;color:var(--navy);padding-block:var(--sec)} /* light, like proof and services, so it reads apart from the blue contact section after it */
 .chans{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(48*var(--u));margin-top:calc(100*var(--u))} /* our own channel cards, in VO1CES colours */
 .chan{display:block;color:#fff;text-decoration:none}
 .chan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;border-radius:calc(30*var(--u));overflow:hidden;background:var(--navy)} /* six covers per channel, like the profile grid */
@@ -427,6 +427,15 @@ h2.rise{display:grid}
   <p class="trust">AI content labelled and disclosed to TikTok standards, licensed music, and no real-person likeness without written consent.</p>
 </section>
 
+<section class="channels wrap" id="channels">
+  <div class="head"><h2 class="rise"><span class="ln"><span>Our channels.</span></span></h2></div>
+  <div class="mosaics">
+    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@fastjourney0" data-unique-id="fastjourney0" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@fastjourney0?refer=creator_embed">@fastjourney0 on TikTok</a></section>
+</blockquote></div>
+    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@thebritishreel" data-unique-id="thebritishreel" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@thebritishreel?refer=creator_embed">@thebritishreel on TikTok</a></section></blockquote></div>
+  </div>
+</section>
+
 <section class="book wrap" id="book">
   <div class="book-copy">
     <svg class="eyes" id="bookEyes" viewBox="0 0 420 240" aria-hidden="true"><g class="eyesWhite" fill="#fff"></g><g class="eyesNavy" fill="#181173"></g></svg>
@@ -440,14 +449,7 @@ h2.rise{display:grid}
     <p class="msg" id="msg" role="status"></p>
   </div>
 </section>
-<section class="channels wrap" id="channels">
-  <div class="head"><h2 class="rise"><span class="ln"><span>Our channels.</span></span></h2></div>
-  <div class="mosaics">
-    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@fastjourney0" data-unique-id="fastjourney0" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@fastjourney0?refer=creator_embed">@fastjourney0 on TikTok</a></section>
-</blockquote></div>
-    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@thebritishreel" data-unique-id="thebritishreel" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@thebritishreel?refer=creator_embed">@thebritishreel on TikTok</a></section></blockquote></div>
-  </div>
-</section>
+
 </main>
 
 <footer class="foot"><canvas class="static" id="brandStatic" aria-hidden="true"></canvas>
