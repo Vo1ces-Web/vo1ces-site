@@ -123,9 +123,16 @@ h3{font-family:"ABC Bingo",sans-serif;font-weight:400;font-size:clamp(20px,calc(
 .work{background:var(--navy);color:#fff;padding-block:var(--sec)}
 .head{display:flex;justify-content:space-between;align-items:end;gap:40px}
 .head .lead{max-width:24em}
-.channels{background:var(--navy);color:#fff;padding-block:var(--sec)} /* takes the place and colour of the old work section */ /* navy, so the contact section reads apart from the blue channels after it */
+.channels{background:var(--blue);color:#fff;padding-block:var(--sec)} /* last section, blue, so the footer static starts from it */
+.book{background:var(--navy)!important} #bookEyes .eyesNavy{fill:var(--blue)} /* contact on navy reads apart from the blue channels after it */ /* navy, so the contact section reads apart from the blue channels after it */
 .chans{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(48*var(--u));margin-top:calc(100*var(--u))} /* our own channel cards, in VO1CES colours */
 .chan{display:block;color:#fff;text-decoration:none}
+.chans .chan{background:rgba(255,255,255,.06);border-radius:calc(30*var(--u));padding:clamp(16px,calc(28*var(--u)),26px)} /* each card reads like the channel's TikTok profile: header, numbers, line, videos */
+.chans .chan-info{margin:0 0 14px}
+.chan-pic{flex:none;width:56px;height:56px;border-radius:50%;object-fit:cover;background:#fff}
+.chan-stats{display:flex;gap:18px;font-size:14px;opacity:.85;margin-bottom:8px}.chan-stats b{font-family:"ABC Bingo",sans-serif;font-weight:400;font-size:18px;margin-right:3px;opacity:1}
+.chans .chan-line{margin:0 0 16px}
+.chans .chan-grid{border-radius:calc(18*var(--u))}
 .chan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;border-radius:calc(30*var(--u));overflow:hidden;background:var(--navy)} /* six covers per channel, like the profile grid */
 .gt{position:relative;display:block;aspect-ratio:400/420;overflow:hidden}
 .gt img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.6,.2,1)}
@@ -395,16 +402,7 @@ h2.rise{display:grid}
 
 
 
-<section class="channels wrap" id="channels">
-  <div class="head"><h2 class="rise"><span class="ln"><span>Our channels.</span></span></h2></div>
-  <div class="mosaics">
-    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@fastjourney0" data-unique-id="fastjourney0" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@fastjourney0?refer=creator_embed">@fastjourney0 on TikTok</a></section>
-</blockquote></div>
-    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@thebritishreel" data-unique-id="thebritishreel" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@thebritishreel?refer=creator_embed">@thebritishreel on TikTok</a></section></blockquote></div>
-    <div class="mosaic"><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@faits.dino" data-unique-id="faits.dino" data-embed-type="creator" style="max-width:780px;min-width:288px;margin:0"><section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@faits.dino?refer=creator_embed">@faits.dino on TikTok</a></section>
-</blockquote></div>
-  </div>
-</section>
+
 
 <section class="services wrap" id="services">
   <h2 class="rise"><span class="ln"><span>Three ways to work with us.</span></span></h2>
@@ -447,6 +445,14 @@ h2.rise{display:grid}
 </section>
 
 
+<section class="channels wrap" id="channels">
+  <div class="head"><h2 class="rise"><span class="ln"><span>Our channels.</span></span></h2></div>
+  <div class="chans">
+    <a class="chan" href="https://www.tiktok.com/@fastjourney0" target="_blank" rel="noopener"><span class="chan-info"><img class="chan-pic" src="media/av-fj.jpg" alt="" width="56" height="56"><span class="chan-txt"><strong>FastJourney</strong><span>@fastjourney0</span></span><span class="chan-go">Follow</span></span><span class="chan-stats"><span><b>149.4K</b> Followers</span><span><b>3.2M</b> Likes</span></span><span class="chan-line">History’s strangest stories, one at a time.</span><span class="chan-grid" aria-label="Six recent FastJourney videos and their views"><span class="gt"><img src="media/g-fj-1.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>106.4K</span></span><span class="gt"><img src="media/g-fj-2.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>16K</span></span><span class="gt"><img src="media/g-fj-3.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>16.7K</span></span><span class="gt"><img src="media/g-fj-4.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>62.5K</span></span><span class="gt"><img src="media/g-fj-5.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>40.2K</span></span><span class="gt"><img src="media/g-fj-6.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>18.1K</span></span></span></a>
+    <a class="chan" href="https://www.tiktok.com/@thebritishreel" target="_blank" rel="noopener"><span class="chan-info"><img class="chan-pic" src="media/av-br.jpg" alt="" width="56" height="56"><span class="chan-txt"><strong>The British Reel</strong><span>@thebritishreel</span></span><span class="chan-go">Follow</span></span><span class="chan-line">British history, told as short stories.</span><span class="chan-grid" aria-label="Six recent The British Reel videos and their views"><span class="gt"><img src="media/g-br-1.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>90.5K</span></span><span class="gt"><img src="media/g-br-2.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>1.2M</span></span><span class="gt"><img src="media/g-br-3.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>150.3K</span></span><span class="gt"><img src="media/g-br-4.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>144.5K</span></span><span class="gt"><img src="media/g-br-5.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>356.7K</span></span><span class="gt"><img src="media/g-br-6.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>270.8K</span></span></span></a>
+    <a class="chan" href="https://www.tiktok.com/@faits.dino" target="_blank" rel="noopener"><span class="chan-info"><img class="chan-pic" src="media/av-fd.jpg" alt="" width="56" height="56"><span class="chan-txt"><strong>Faits Dino</strong><span>@faits.dino</span></span><span class="chan-go">Follow</span></span><span class="chan-stats"><span><b>117.8K</b> Followers</span><span><b>748.2K</b> Likes</span></span><span class="chan-line">Dinosaur facts, brought back to life.</span><span class="chan-grid" aria-label="Six recent Faits Dino videos and their views"><span class="gt"><img src="media/g-fd-1.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>19.7K</span></span><span class="gt"><img src="media/g-fd-2.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>12.6K</span></span><span class="gt"><img src="media/g-fd-3.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>15.8K</span></span><span class="gt"><img src="media/g-fd-4.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>16.9K</span></span><span class="gt"><img src="media/g-fd-5.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>15.6K</span></span><span class="gt"><img src="media/g-fd-6.jpg" alt="" decoding="async"><span class="gv"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z"/></svg>19.7K</span></span></span></a>
+  </div>
+</section>
 </main>
 
 <footer class="foot"><canvas class="static" id="brandStatic" aria-hidden="true"></canvas>
@@ -803,11 +809,11 @@ document.querySelectorAll('.tt-cover').forEach(b=>{
     cv.px={step(){ if(Math.random()<.35&&dots.length){const d=dots[Math.random()*dots.length|0];draw(d,0);if(place(d))draw(d,1);} }};
     io.observe(cv);
   };
-  loose('.channels',[['#3A33B8',.6],['#3B5BE0',.4]],'h2,.mosaic');
   loose('.how',[['#FFFFFF',.62],['#B4C6FD',.38]],'h2,h3,.steps p,.num-eye,.trust');
   const SKY=[['#2B50DF',.5],['#7391FF',.42],['#FFFFFF',.08]];
   loose('.hero',SKY,'h1,.sub,.ctas .btn');
   loose('.book',SKY,'h2,.lead');
+  loose('.channels',SKY,'h2,.chan');
   // a slow twinkle, only for fields on screen
   if(!calm) setInterval(()=>{ if(!document.hidden) for(const f of live) if(f.step) f.step(); else for(let n=Math.ceil(f.w*f.h*.004);n--;) f.put(Math.random()*f.w|0,Math.random()*f.h|0); },130);
 })();
